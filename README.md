@@ -1,16 +1,16 @@
-## Hi there 👋
+ ### Hi, I'm Rithu Joshna 👋
 
-<!--
-**rithujoshnaamarendran2512/rithujoshnaamarendran2512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate (**SRM University, 2026**) focused on **Python Backend Development** and **AI/Agentic Web Applications**. I enjoy building clean REST APIs, LLM-powered workflows, and practical developer tools.
 
-Here are some ideas to get you started:
+#### 🛠️ Tech Stack
+- **Languages:** Python, SQL, JavaScript, HTML/CSS
+- **Backend & Web:** FastAPI, REST APIs, PostgreSQL, SQLAlchemy
+- **AI & Agents:** LLM Integration, Prompt Engineering, Agentic Workflows
+- **Tools & Cloud:** Git, GitHub, Docker, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Featured Project
+- **[Smart Agentic Career Navigator](https://github.com/rithujoshnaamarendran2512/SMART-AGENTIC-CAREER-NAVIGATOR)** — An AI-powered career guidance assistant built with Python and agentic workflows to help students explore roles and skill roadmaps.
+
+#### 📫 Connect With Me
+- **LinkedIn:** [https://linkedin.com/in/rithu-joshna-4539892a3](https://linkedin.com/in/rithu-joshna-4539892a3) 
+- **Email:** a.rithujoshna@gmail.com
