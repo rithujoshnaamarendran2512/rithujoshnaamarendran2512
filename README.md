@@ -11,7 +11,7 @@ Computer Science graduate (**SRM University, 2026**) focused on **Python Backend
 #### 🚀 Featured Project
 - **[Smart Agentic Career Navigator](https://github.com/rithujoshnaamarendran2512/SMART-AGENTIC-CAREER-NAVIGATOR-)** ([Live Demo](https://smart-agentic-career-navigator.vercel.app)) — A multi-agent AI career guidance web app built with React, TypeScript, Tailwind CSS, and Supabase where 8 specialized agents analyze profiles, compute skill gaps, and generate adaptive 7-phase roadmaps.
 
-- **Smart Job Aggregator & Application Copilot** — A RESTful Python backend (`https://github.com`) built with FastAPI, SQLAlchemy, Pydantic, and Pytest that aggregates remote tech jobs, scores listings against candidate skills, tracks application stages, and generates tailored outreach pitches.
+- **Smart Job Aggregator & Application Copilot** — A RESTful Python backend (`https://github.com/rithujoshnaamarendran2512/fastapi-job-copilot`) built with FastAPI, SQLAlchemy, Pydantic, and Pytest that aggregates remote tech jobs, scores listings against candidate skills, tracks application stages, and generates tailored outreach pitches.
 
 #### 📫 Connect With Me
 - **LinkedIn:** [https://linkedin.com/in/rithu-joshna-4539892a3](https://linkedin.com/in/rithu-joshna-4539892a3) 
